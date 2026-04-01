@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251414952425",
+    "project_id": "userauthapp-8be8b",
+    "storage_bucket": "userauthapp-8be8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251414952425:android:2778e85ed384cb1b1ef378",
+        "android_client_info": {
+          "package_name": "com.example.userauthapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoYP43D5_ilNaW8SpbyuvdpsRtzW9JOds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
